@@ -7,7 +7,7 @@
 </ul>
 <h3>Server</h3>
 <ul><li>uid: number not null</li>
-<li>manifest: string not null unique</li>
+<li>serverData: string not null </li>
 <li>name: string not null unique</li>
 <li>mods: [mods] </li>
 <li>client : string </li>
